@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quotes प्रेरणा | बाबासाहेब की गौरवगाथा</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Rozha+One&family=Poppins:wght@300;400;600&display=swap');
+
+        :root {
+            --glass: rgba(255, 255, 255, 0.1);
+            --border: rgba(255, 255, 255, 0.2);
+            --gold: #ffcc33;
+            --blue-gradient: linear-gradient(-45deg, #0f2027, #203a43, #2c5364, #1e3c72);
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background: var(--blue-gradient);
+            background-size: 400% 400%;
+            animation: gradientBG 15s ease infinite;
+            color: #fff;
+            font-family: 'Poppins', sans-serif;
+            display: flex;
+            justify-content: center;
+        }
+
+        @keyframes gradientBG {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .main-wrapper {
+            max-width: 850px;
+            width: 95%;
+            margin: 40px 0;
+        }
+
+        /* Ultra Glassmorphism Card */
+        .glass-card {
+            background: var(--glass);
+            backdrop-filter: blur(25px);
+            -webkit-backdrop-filter: blur(25px);
+            border: 1px solid var(--border);
+            border-radius: 40px;
+            padding: 50px 30px;
+            box-shadow: 0 25px 50px rgba(0,0,0,0.4);
+            position: relative;
+            overflow: hidden;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        /* Animated Text Logo */
+        .text-logo {
+            width: 100px;
+            height: 100px;
+            background: linear-gradient(135deg, var(--gold), #f39c12);
+            margin: 0 auto 20px;
+            border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+            font-weight: bold;
+            color: #1e3c72;
+            box-shadow: 0 10px 20px rgba(255, 204, 51, 0.3);
+            animation: morph 6s ease-in-out infinite;
+        }
+
+        @keyframes morph {
+            0%, 100% { border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%; }
+            50% { border-radius: 70% 30% 30% 70% / 70% 70% 30% 30%; }
+        }
+
+        h1 {
+            font-family: 'Rozha One', serif;
+            font-size: 3rem;
+            margin: 10px 0;
+            background: linear-gradient(to bottom, #fff, #bdc3c7);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .yt-button {
+            display: inline-block;
+            text-decoration: none;
+            color: #fff;
+            background: rgba(255, 255, 255, 0.1);
+            padding: 12px 30px;
+            border-radius: 50px;
+            border: 1px solid var(--gold);
+            font-weight: 600;
+            transition: 0.4s;
+            margin-top: 15px;
+        }
+
+        .yt-button:hover {
+            background: var(--gold);
+            color: #000;
+            box-shadow: 0 0 20px rgba(255, 204, 51, 0.4);
+            transform: translateY(-3px);
+        }
+
+        /* Journey Sections */
+        .section-box {
+            background: rgba(255, 255, 255, 0.05);
+            margin-bottom: 25px;
+            padding: 30px;
+            border-radius: 25px;
+            border-left: 5px solid var(--gold);
+            transition: 0.3s;
+        }
+
+        .section-box:hover {
+            background: rgba(255, 255, 255, 0.08);
+            transform: scale(1.02);
+        }
+
+        .section-box h3 {
+            color: var(--gold);
+            margin-bottom: 15px;
+            font-size: 1.4rem;
+        }
+
+        .quote-glow {
+            text-align: center;
+            font-family: 'Rozha One', serif;
+            font-size: 1.8rem;
+            color: var(--gold);
+            padding: 40px 20px;
+            border: 1px dashed var(--border);
+            border-radius: 20px;
+            margin: 40px 0;
+            text-shadow: 0 0 10px rgba(255, 204, 51, 0.3);
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            font-size: 0.85rem;
+            opacity: 0.6;
+            padding-bottom: 50px;
+        }
+
+        /* Responsive Mobile */
+        @media (max-width: 600px) {
+            h1 { font-size: 2.2rem; }
+            .glass-card { padding: 30px 15px; }
+            .section-box { padding: 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="main-wrapper">
+        <div class="glass-card">
+            
+            <header>
+                <div class="text-logo">Q</div>
+                <h1>Quotes प्रेरणा</h1>
+                <p style="color: #aaa; letter-spacing: 1px;">जीवन बदलना है, तो विचार बदलिए</p>
+                <a href="https://youtube.com/channel/UCjhGoaOkQWkCspi38xWmidQ?si=g73v8qSLA0KnGAfJ" target="_blank" class="yt-button">
+                    Visit YouTube Channel
+                </a>
+            </header>
+
+            <div class="section-box">
+                <h3>1. जन्म और संघर्ष (1891 - 1900)</h3>
+                <p>बाबासाहेब का जन्म 14 अप्रैल 1891 को हुआ था। एक अछूत समझे जाने वाले परिवार में जन्म लेने के कारण, उन्हें स्कूल के बाहर बैठकर पढ़ाई करनी पड़ी, लेकिन उनके इरादे फौलादी थे।</p>
+            </div>
+
+            <div class="section-box">
+                <h3>2. शिक्षा की शक्ति</h3>
+                <p>दुनिया के सबसे बड़े विद्वानों में से एक, बाबासाहेब ने अमेरिका और इंग्लैंड से अर्थशास्त्र और कानून में डिग्रियां हासिल कीं। उन्होंने साबित किया कि शिक्षा ही गुलामी की बेड़ियों को काट सकती है।</p>
+            </div>
+
+            <div class="quote-glow">
+                "शिक्षा शेरनी का दूध है, जो इसे पियेगा वो दहाड़ेगा!"
+            </div>
+
+            <div class="section-box">
+                <h3>3. समाज सुधार और अधिकार</h3>
+                <p>महाड़ सत्याग्रह हो या कालाराम मंदिर प्रवेश, उन्होंने हर जगह समानता की बात की। उन्होंने 'मूकनायक' और 'बहिष्कृत भारत' जैसे अखबार निकालकर दबे-कुचले लोगों की आवाज बुलंद की।</p>
+            </div>
+
+            <div class="section-box">
+                <h3>4. संविधान के रचयिता</h3>
+                <p>स्वतंत्र भारत के पहले कानून मंत्री के रूप में, उन्होंने देश को दुनिया का सबसे बड़ा लिखित संविधान दिया, जिसमें हर नागरिक को बराबर का हक मिला।</p>
+            </div>
+
+            <div class="section-box">
+                <h3>5. महापरिनिर्वाण (1956)</h3>
+                <p>6 दिसंबर 1956 को बाबासाहेब ने अंतिम सांस ली। जाने से पहले उन्होंने लाखों लोगों को बौद्ध धम्म का मार्ग दिखाया, जो शांति और भाईचारे का प्रतीक है।</p>
+            </div>
+
+        </div>
+
+        <footer>
+            <p>&copy; 2024 Quotes प्रेरणा | जय भीम | शिक्षित बनो, संगठित रहो, संघर्ष करो।</p>
+        </footer>
+    </div>
+
+</body>
+</html>
